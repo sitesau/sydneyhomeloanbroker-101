@@ -1,0 +1,22 @@
+{
+  "wheel_id": 120,
+  "slug": "sydneyhomeloanbroker-101",
+  "project": "home-loan-brokers-sydney-comparison-s-101",
+  "parent_t1_ref": "sydneyhomeloanbroker-001",
+  "node_role": "feeder",
+  "money_target": "sydneyhomeloanbroker.com.au",
+  "primary_kw": "home loan brokers sydney comparison",
+  "intended_url": "https://home-loan-brokers-sydney-comparison-s-101.surge.sh/",
+  "links": [
+    {
+      "target_url": "https://home-loan-brokers-sydney-s-150.s3.ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "home loan brokers sydney",
+      "rel": "follow"
+    },
+    {
+      "target_url": "https://home-loan-brokers-sydney-s-150.s3.ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "home loan brokers sydney",
+      "rel": "follow"
+    }
+  ]
+}
