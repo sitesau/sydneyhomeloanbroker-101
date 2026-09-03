@@ -6,7 +6,7 @@
   "node_role": "feeder",
   "money_target": "sydneyhomeloanbroker.com.au",
   "primary_kw": "home loan brokers sydney comparison",
-  "intended_url": "https://home-loan-brokers-sydney-comparison-s-101.surge.sh/",
+  "intended_url": "https://aumedia.neocities.org/home-loan-brokers-sydney-comparison-s-101/",
   "links": [
     {
       "target_url": "https://home-loan-brokers-sydney-s-150.s3.ap-southeast-2.amazonaws.com/index.html",
@@ -18,5 +18,6 @@
       "anchor": "home loan brokers sydney",
       "rel": "follow"
     }
-  ]
+  ],
+  "structure": "wheel"
 }
